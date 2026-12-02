@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- ================= 1. SEO ON-PAGE ================= -->
+  <title>Yellow Jacket | Moda Masculina Jovem e Urbana</title>
+  <meta name="description" content="Camisetas oversized, moletons, calças cargo e acessórios com estilo urbano na Yellow Jacket. Confira os lançamentos e participe dos sorteios.">
+  <meta name="keywords" content="moda masculina jovem, camisetas oversized, moletons masculinos, calças cargo, moda urbana, Yellow Jacket">
+  <meta name="author" content="Equipe Yellow Jacket">
+  <link rel="canonical" href="https://seu-dominio.com.br/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Yellow Jacket | Moda Masculina Jovem">
+  <meta property="og:description" content="Vista atitude. Oversized, moletons e calças cargo com estilo urbano e autenticidade. Confira os lançamentos da Yellow Jacket.">
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23e9dd32'/><text x='50' y='66' font-size='50' text-anchor='middle' fill='%230a0a04' font-family='sans-serif' font-weight='bold'>YJ</text></svg>">
+
+  <!-- ================= 2. DADOS ESTRUTURADOS ================= -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Store",
+    "name": "Yellow Jacket",
+    "description": "Loja de moda masculina jovem com camisetas oversized, moletons, calças cargo e acessórios de estilo urbano.",
+    "url": "https://seu-dominio.com.br/",
+    "address": { "@type": "PostalAddress", "addressCountry": "BR" }
+  }
+  </script>
+
+  <!-- ================= 3. ESTILOS ================= -->
+  <style>
+    :root{
+      --primaria:#e9dd32;
+      --primaria-esc:#0a0a04;
+      --clara:#fdf9c4;
+      --texto:#0f172a; --suave:#475569; --fundo:#ffffff; --alt:#f8fafc; --borda:#e2e8f0;
+      --ok:#16a34a; --max:1040px;
+    }
+    *{margin:0;padding:0;box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{font-family:'Segoe UI',system-ui,sans-serif;color:var(--texto);background:var(--fundo);line-height:1.6}
+    a{color:var(--primaria-esc);text-decoration:none} a:hover{text-decoration:underline}
+    .skip{position:absolute;left:-9999px;top:0;background:var(--primaria);color:var(--primaria-esc);padding:10px 16px;z-index:99}
+    .skip:focus{left:0}
+
+    /* Cabeçalho */
+    header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.95);backdrop-filter:blur(6px);border-bottom:1px solid var(--borda)}
+    .wrap{max-width:var(--max);margin:0 auto;padding:0 18px}
+    .head{display:flex;align-items:center;justify-content:space-between;padding:12px 18px;gap:12px}
+    .logo{font-weight:900;font-size:1.15rem;color:var(--texto);display:flex;align-items:center;gap:8px}
+    .logo-box{width:34px;height:34px;border-radius:8px;background:var(--primaria);color:var(--primaria-esc);display:flex;align-items:center;justify-content:center;font-weight:900}
+    nav{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+    nav a{color:var(--suave);font-weight:600;font-size:.9rem;padding:6px 10px;border-radius:6px}
+    nav a:hover{background:var(--clara);color:var(--primaria-esc);text-decoration:none}
+    nav a.btn{color:var(--primaria-esc)}
+    .btn{display:inline-block;background:var(--primaria);color:var(--primaria-esc);padding:12px 24px;border-radius:99px;font-weight:800;border:2px solid var(--primaria);cursor:pointer;font-size:.95rem;transition:background .2s,color .2s}
+    .btn:hover{background:var(--primaria-esc);border-color:var(--primaria-esc);color:var(--primaria);text-decoration:none}
+    .btn-out{background:transparent;color:var(--primaria-esc);border:2px solid var(--primaria-esc)}
+    .btn-out:hover{background:var(--primaria-esc);color:var(--primaria)}
+
+    /* Seções */
+    section{padding:52px 0}
+
+    /* HERO: imagem ocupa toda a metade direita, de ponta a ponta */
+    .hero{
+      position:relative;
+      overflow:hidden;
+      padding:0;
+      min-height:480px;
+      display:flex;
+      align-items:center;
+      background:linear-gradient(135deg,#fffde7,#ffffff 70%);
+    }
+    .hero-modelo{
+      position:absolute;
+      top:0;right:0;bottom:0;
+      width:52%;
+      margin:0;
+    }
+    .hero-modelo img{
+      display:block;
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      object-position:center;
+      mix-blend-mode:multiply; /* o fundo branco da foto se funde ao fundo do hero */
+      -webkit-mask-image:linear-gradient(to right,transparent 0,#000 22%);
+      mask-image:linear-gradient(to right,transparent 0,#000 22%);
+    }
+    .hero .wrap{position:relative;z-index:2;width:100%}
+    .hero-txt{max-width:48%;padding:70px 0}
+    .hero h1{
+      font-size:clamp(2rem,5vw,3.2rem);
+      line-height:1.08;
+      font-weight:900;
+      letter-spacing:-.02em;
+      color:var(--primaria-esc);
+      margin-bottom:16px;
+    }
+    .hero h1 span{
+      background:linear-gradient(transparent 62%,var(--primaria) 62%);
+      padding:0 4px;
+    }
+    .hero p{font-size:1.08rem;color:#334155;margin:0 0 26px;max-width:46ch}
+    .hero-cta{display:flex;gap:12px;flex-wrap:wrap}
+
+    @media(max-width:740px){
+      .hero{display:block;min-height:0}
+      .hero-modelo{position:relative;width:100%;height:300px}
+      .hero-modelo img{-webkit-mask-image:linear-gradient(to bottom,#000 70%,transparent);mask-image:linear-gradient(to bottom,#000 70%,transparent)}
+      .hero-txt{max-width:100%;padding:8px 0 40px}
+    }
+
+    .grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:20px}
+    h2{font-size:1.7rem;line-height:1.2;margin-bottom:10px;font-weight:900;letter-spacing:-.01em}
+    h3{font-size:1.05rem;margin-bottom:6px}
+    .card{background:#fff;border:1px solid var(--borda);border-top:4px solid var(--primaria);border-radius:12px;padding:20px}
+    .alt{background:var(--alt)}
+
+    /* Formulário */
+    .form-box{max-width:540px;margin:0 auto;background:#fff;border:1px solid var(--borda);border-radius:12px;padding:24px}
+    .campo{margin-bottom:12px}
+    .campo label{display:block;font-size:.82rem;font-weight:700;margin-bottom:4px}
+    .campo input,.campo select,.campo textarea{width:100%;padding:10px;border:1px solid var(--borda);border-radius:8px;font:inherit}
+    .ok-msg{display:none;background:#dcfce7;border:1px solid var(--ok);color:#166534;padding:10px;border-radius:8px;margin-top:10px;text-align:center;font-weight:700}
+    footer{background:#0f172a;color:#cbd5e1;padding:30px 0;font-size:.86rem;text-align:center}
+
+    /* Painel de telemetria */
+    .fab{position:fixed;bottom:18px;right:18px;z-index:999;width:52px;height:52px;border-radius:50%;background:#7c3aed;color:#fff;border:none;font-size:1.3rem;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.3)}
+    .dbg{position:fixed;bottom:80px;right:18px;z-index:998;width:330px;max-width:calc(100vw - 36px);background:#0f172a;color:#e2e8f0;border:2px solid #7c3aed;border-radius:12px;padding:14px;font-size:.78rem;display:none}
+    .dbg.on{display:block}
+    .dbg-stat{display:flex;justify-content:space-between;padding:4px 0;border-bottom:1px dashed #334155}
+    .dbg-btns{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:10px}
+    .dbg-btns button{background:#1e293b;color:#e2e8f0;border:1px solid #334155;padding:7px;border-radius:6px;cursor:pointer;font-size:.74rem;font-weight:700}
+    .dbg-btns button.pri{background:#7c3aed;border-color:#7c3aed;color:#fff}
+    .dbg textarea{width:100%;height:95px;margin-top:8px;background:#020617;color:#38bdf8;border:1px solid #334155;border-radius:6px;padding:6px;font-family:monospace;font-size:.68rem}
+  </style>
+</head>
+<body>
+  <a href="#principal" class="skip">Pular para o conteúdo</a>
+
+  <!-- ================= 4. CABEÇALHO ================= -->
+  <header>
+    <div class="wrap head">
+      <a href="#" class="logo" data-track="logo">
+        <span class="logo-box" aria-hidden="true">YJ</span>
+        <span>Yellow Jacket</span>
+      </a>
+      <nav aria-label="Menu principal">
+        <a href="#destaques" data-track="nav-destaques">Destaques</a>
+        <a href="#conteudo" data-track="nav-conteudo">Como Comprar no site</a>
+        <a href="#contato" class="btn" data-track="cta-topo">Participar Sorteios</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="principal">
+    <!-- ================= 5. HERO ================= -->
+    <section class="hero" data-section="hero">
+      <figure class="hero-modelo">
+        <img
+          src="modelo-yellow-jacket.png"
+          alt="Modelo usando camiseta branca com detalhes amarelos e calça amarela da Yellow Jacket"
+        >
+      </figure>
+      <div class="wrap">
+        <div class="hero-txt">
+          <h1>Moda masculina urbana que <span>não passa despercebida</span></h1>
+          <p>
+            Oversized, moletons pesados, calças cargo e acessórios para quem veste atitude. Conforto, estilo e personalidade do rolê ao dia a dia. Garanta os lançamentos da Yellow Jacket.
+          </p>
+          <div class="hero-cta">
+            <a href="#contato" class="btn" data-track="cta-hero">Ver lançamentos</a>
+            <a href="#conteudo" class="btn btn-out" data-track="cta-saiba-mais">Como comprar</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 6. DESTAQUES ================= -->
+    <section id="destaques" class="alt" data-section="destaques">
+      <div class="wrap">
+        <h2>Peças que falam por você</h2>
+        <p style="color:var(--suave)">Camisetas, moletons e calças pensadas para quem não segue o padrão. Escolha o que combina com o seu estilo e saia na frente.</p>
+        <div class="grid3">
+          <article class="card"><h3>👕 Camisetas oversized</h3><p style="color:var(--suave)">Modelagem ampla, caimento solto e visual de quem chegou para marcar presença.</p></article>
+          <article class="card"><h3>🧥 Moletons e calças cargo</h3><p style="color:var(--suave)">Pesados, confortáveis e cheios de atitude. Volume, bolsos e estilo para o dia inteiro.</p></article>
+          <article class="card"><h3>🎁 Lançamentos e sorteios</h3><p style="color:var(--suave)">Fique de olho nas novidades e concorra a peças exclusivas. Quem é Yellow Jacket sai na frente.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 7. CONTEÚDO INFORMATIVO ================= -->
+    <section id="conteudo" data-section="conteudo">
+      <div class="wrap" style="max-width:780px">
+        <article>
+          <h2>Comprar na Yellow Jacket é simples e rápido</h2>
+          <p style="color:var(--suave);margin:10px 0">
+            Veja as peças, confira preços e tamanhos e escolha o seu look em poucos cliques.
+          </p>
+          <h3>1. Para quem é a Yellow Jacket?</h3>
+          <p style="color:var(--suave);margin-bottom:10px">Para quem curte moda masculina jovem, tendências urbanas e peças que unem conforto e autenticidade. Camisetas oversized, moletons, calças cargo e acessórios para todos os momentos.</p>
+          <h3>2. Como conhecer as peças e comprar?</h3>
+          <p style="color:var(--suave)">Acompanhe os lançamentos em vídeo no Instagram, TikTok e YouTube. Depois, acesse o site, confira peças, preços e tamanhos e escolha o seu. Ficou com dúvida? Chame a nossa equipe pelo formulário.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= 8. FORMULÁRIO ================= -->
+    <section id="contato" class="alt" data-section="contato">
+      <div class="wrap">
+        <div class="form-box">
+          <h2>Bora conversar?</h2>
+          <p style="color:var(--suave);font-size:.9rem;margin-bottom:14px">Tire dúvidas sobre produtos, pedidos, tamanhos ou participe dos sorteios. A equipe Yellow Jacket responde você.</p>
+          <form id="formProjeto">
+            <div class="campo"><label for="nome">Nome *</label><input id="nome" required placeholder="Digite seu nome"></div>
+            <div class="campo"><label for="email">E-mail *</label><input id="email" type="email" required placeholder="voce@email.com"></div>
+            <div class="campo">
+              <label for="interesse">Assunto</label>
+              <select id="interesse">
+                <option value="Informações sobre produtos">Informações sobre produtos</option>
+                <option value="Dúvidas sobre pedidos">Dúvidas sobre pedidos</option>
+                <option value="Sorteios e promoções">Sorteios e promoções</option>
+                <option value="Trocas, entregas ou suporte">Trocas, entregas ou suporte</option>
+              </select>
+            </div>
+            <div class="campo">
+              <label for="persona">O que você procura?</label>
+              <select id="persona">
+                <option value="cliente">Conhecer roupas e lançamentos</option>
+                <option value="tamanhos">Ajuda com tamanhos</option>
+                <option value="pedido">Ajuda com um pedido</option>
+                <option value="outro">Outro assunto</option>
+              </select>
+            </div>
+            <div class="campo"><label for="msg">Mensagem (opcional)</label><textarea id="msg" rows="2" placeholder="Escreva sua dúvida ou mensagem..."></textarea></div>
+            <button type="submit" class="btn" style="width:100%" data-track="form-submit">Enviar mensagem</button>
+            <div id="okMsg" class="ok-msg" role="status">✅ Mensagem enviada! Em breve entramos em contato.</div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">© 2026 Yellow Jacket — Vista atitude. Moda masculina jovem com estilo urbano e autenticidade.</div>
+  </footer>
+
+  <!-- ================= 9. TELEMETRIA ================= -->
+  <button class="fab" id="dbgFab" aria-label="Abrir Analytics e JSON" title="Analytics &amp; JSON">📊</button>
+  <div class="dbg" id="dbgBox" role="dialog" aria-label="Telemetria local">
+    <strong>📊 Telemetria Local (localStorage)</strong>
+    <div class="dbg-stat"><span>Eventos salvos</span><strong id="stEv">0</strong></div>
+    <div class="dbg-stat"><span>Scroll máx.</span><strong id="stSc">0%</strong></div>
+    <div class="dbg-stat"><span>Formulários</span><strong id="stFm">0</strong></div>
+    <div class="dbg-btns">
+      <button type="button" class="pri" id="btnExp">⬇️ Exportar JSON</button>
+      <button type="button" id="btnImp">⬆️ Importar JSON</button>
+      <button type="button" id="btnVer">👁️ Ver JSON</button>
+      <button type="button" id="btnClr">🗑️ Limpar</button>
+    </div>
+    <input type="file" id="impFile" accept=".json,application/json" style="display:none">
+    <textarea id="dbgJson" readonly placeholder="Clique em Ver JSON..."></textarea>
+  </div>
+
+  <!-- ================= 10. JAVASCRIPT ================= -->
+  <script>
+  (function(){
+    var CHAVE = 'buscaweb_aluno_analytics';
+    var sessId = 'sess_' + Date.now().toString(36);
+    var inicio = Date.now(), scrollMax = 0, secAtual = null, secIni = null, formIni = false, formEnv = false;
+
+    function ler(){ try{ return JSON.parse(localStorage.getItem(CHAVE) || '[]'); }catch(e){ return []; } }
+    function salvar(arr){ try{ localStorage.setItem(CHAVE, JSON.stringify(arr)); }catch(e){} }
+    function reg(tipo, dados){
+      var arr = ler();
+      arr.push({ sessao:sessId, tipo:tipo, timestamp:Date.now(), url:location.href, viewport:{w:innerWidth,h:innerHeight}, scrollY:scrollY, dados:dados||{} });
+      salvar(arr); atualizarUI();
+    }
+
+    function extrairSeoDom(){
+      var h1s = document.querySelectorAll('h1');
+      var imgs = Array.from(document.querySelectorAll('img'));
+      var noAlt = imgs.filter(function(i){ return !(i.getAttribute('alt')||'').trim(); }).length;
+      var txt = (document.body.innerText || '').replace(/\s+/g,' ').trim();
+      return {
+        title: document.title,
+        metaDescription: document.querySelector('meta[name="description"]')?.content || '',
+        canonical: document.querySelector('link[rel="canonical"]')?.href || '',
+        htmlLang: document.documentElement.lang || '',
+        hasViewport: !!document.querySelector('meta[name="viewport"]'),
+        h1Count: h1s.length,
+        h2Count: document.querySelectorAll('h2').length,
+        h3Count: document.querySelectorAll('h3').length,
+        totalImages: imgs.length,
+        imagesWithoutAlt: noAlt,
+        hasSchemaJsonLd: !!document.querySelector('script[type="application/ld+json"]'),
+        ctaCount: document.querySelectorAll('[data-track],button,a.btn').length,
+        wordCount: txt ? txt.split(' ').length : 0
+      };
+    }
+
+    reg('page_view', { titulo: document.title });
+
+    addEventListener('scroll', function(){
+      var h = document.documentElement.scrollHeight - innerHeight;
+      var p = h > 0 ? Math.round((scrollY / h) * 100) : 0;
+      if(p > scrollMax){ scrollMax = p; if(p % 25 === 0) reg('scroll', { profundidade:p }); }
+    }, { passive:true });
+
+    document.addEventListener('click', function(e){
+      if(e.target.closest('#dbgBox') || e.target.closest('#dbgFab')) return;
+      var cta = e.target.closest('[data-track]');
+      if(cta) reg('cta_click', { track:cta.getAttribute('data-track'), texto:(cta.textContent||'').trim().slice(0,40), x:e.clientX, y:e.clientY });
+      reg('click', { x:e.clientX, y:e.clientY, scrollY:scrollY });
+    });
+
+    if('IntersectionObserver' in window){
+      var obs = new IntersectionObserver(function(ents){
+        ents.forEach(function(en){
+          var n = en.target.getAttribute('data-section');
+          if(en.isIntersecting){
+            if(secAtual && secIni) reg('time_on_section', { secao:secAtual, duracao_s:Math.round((Date.now()-secIni)/1000) });
+            secAtual = n; secIni = Date.now();
+          } else if(secAtual === n && secIni){
+            reg('time_on_section', { secao:n, duracao_s:Math.round((Date.now()-secIni)/1000) });
+            secAtual = null; secIni = null;
+          }
+        });
+      }, { threshold:0.45 });
+      document.querySelectorAll('[data-section]').forEach(function(s){ obs.observe(s); });
+    }
+
+    var form = document.getElementById('formProjeto');
+    form.addEventListener('input', function(){ if(!formIni){ formIni=true; reg('form_start',{}); } });
+    form.addEventListener('submit', function(e){
+      e.preventDefault(); formEnv = true;
+      var nome = document.getElementById('nome').value.trim();
+      var email = document.getElementById('email').value.trim();
+      var msg = document.getElementById('msg').value.trim();
+      reg('form_submit', {
+        nome_mascarado: nome ? nome.split(' ')[0] + ' ***' : '***',
+        email_mascarado: email.indexOf('@')>-1 ? email.slice(0,2)+'***@'+email.split('@')[1] : '***',
+        telefone_mascarado: '—',
+        servico: document.getElementById('interesse').value,
+        persona_hint: document.getElementById('persona').value,
+        tem_mensagem: msg.length > 0,
+        tamanho_mensagem: msg.length
+      });
+      document.getElementById('okMsg').style.display = 'block';
+      form.reset();
+    });
+
+    addEventListener('beforeunload', function(){
+      if(formIni && !formEnv) reg('form_abandon', {});
+      reg('exit', { duracao_total_s:Math.round((Date.now()-inicio)/1000), scroll_max:scrollMax });
+    });
+
+    function atualizarUI(){
+      var arr = ler();
+      document.getElementById('stEv').textContent = arr.length;
+      document.getElementById('stSc').textContent = scrollMax + '%';
+      document.getElementById('stFm').textContent = arr.filter(function(x){ return x.tipo === 'form_submit'; }).length;
+    }
+
+    document.getElementById('dbgFab').onclick = function(){ document.getElementById('dbgBox').classList.toggle('on'); atualizarUI(); };
+    document.getElementById('btnVer').onclick = function(){ document.getElementById('dbgJson').value = JSON.stringify({ schema:'BuscaWeb-Site-Telemetry', seoMeta:extrairSeoDom(), eventos:ler() }, null, 2); };
+    document.getElementById('btnExp').onclick = function(){
+      var payload = { schema:'BuscaWeb-Site-Telemetry', exportedAt:new Date().toISOString(), seoMeta:extrairSeoDom(), eventos:ler() };
+      var a = document.createElement('a');
+      a.href = URL.createObjectURL(new Blob([JSON.stringify(payload,null,2)], {type:'application/json'}));
+      a.download = 'telemetria-projeto-' + sessId + '.json'; a.click();
+    };
+    document.getElementById('btnImp').onclick = function(){ document.getElementById('impFile').click(); };
+    document.getElementById('impFile').onchange = function(e){
+      var f = e.target.files[0]; if(!f) return;
+      var rd = new FileReader();
+      rd.onload = function(){
+        try{
+          var parsed = JSON.parse(rd.result);
+          var incoming = Array.isArray(parsed) ? parsed : (Array.isArray(parsed.eventos) ? parsed.eventos : null);
+          if(!incoming) return alert('JSON inválido.');
+          var atual = ler();
+          salvar(atual.concat(incoming)); atualizarUI();
+          alert('✅ ' + incoming.length + ' evento(s) importado(s) para o localStorage!');
+        }catch(err){ alert('Erro ao ler JSON: ' + err.message); }
+      };
+      rd.readAsText(f);
+    };
+    document.getElementById('btnClr').onclick = function(){ if(confirm('Limpar eventos locais?')){ localStorage.removeItem(CHAVE); document.getElementById('dbgJson').value=''; atualizarUI(); } };
+    atualizarUI();
+  })();
+  </script>
+</body>
+</html>
